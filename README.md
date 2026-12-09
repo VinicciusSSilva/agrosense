@@ -10,7 +10,7 @@ preparados para integração futura via MQTT. Os dados são fictícios.
 | `index.html`, `assets/` | Dashboard (HTML, CSS, JavaScript, Chart.js) |
 | `iotService.js` | Camada de comunicação: modo simulado/conectado, mensagens JSON, histórico |
 | `agrosense_galpao01.ino` | Firmware do ESP32 (Cirkit/Wokwi); comandos e telemetria pelo Serial Monitor |
-| `IOT_GALPAO.ckt` | Circuito no Cirkit Designer (se incluído na entrega) |
+| `IOT_GALPAO.ckt` | Circuito no Cirkit Designer|
 | `.github/workflows/static.yml` | Publicação no GitHub Pages |
 
 ## Como executar
